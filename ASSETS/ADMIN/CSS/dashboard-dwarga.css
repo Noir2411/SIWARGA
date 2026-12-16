@@ -1,0 +1,59 @@
+/* =========================================================
+   SIWARGA - DATA WARGA
+   ========================================================= */
+
+/* =========================================================
+   FORM ANGGOTA
+   ========================================================= */
+.anggota-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.anggota-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.anggota-row input[type="text"] {
+  flex: 1;
+}
+
+.anggota-row .icon-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.form-hint {
+  margin: 0 0 8px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* =========================================================
+   FLASH SUCCESS
+   ========================================================= */
+.alert-success {
+  background: #e6f7ec;
+  color: #1e7e34;
+  border-color: #b7e4c7;
+}
+
+/* =========================================================
+   EMPTY STATE TABEL
+   ========================================================= */
+#emptyState {
+  display: none;
+}
+
+/* =========================================================
+   FORM TERSEMBUNYI
+   ========================================================= */
+.form-hidden {
+  display: none;
+}

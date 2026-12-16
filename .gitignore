@@ -1,0 +1,18 @@
+# Kredensial database
+CONFIG/config.php
+CONFIG/config co.txt
+
+# Database berisi data asli warga
+DB/*.sql
+
+# Izinkan struktur database (tanpa data)
+!DB/schema.sql
+
+# File upload dari pengguna
+uploads/
+
+# File sistem dan editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

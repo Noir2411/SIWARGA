@@ -1,0 +1,69 @@
+/* ASSETS/manajemen-pengguna.css
+   Tambahan untuk halaman Manajemen Pengguna, dimuat setelah Dashboard.css */
+
+[hidden] { display: none !important; }
+
+.alert-success {
+    background: #d1fae5;
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+/* Tombol kecil di tabel */
+.btn-sm {
+    padding: 6px 12px;
+    font-size: 12.5px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: inherit;
+}
+
+.btn-danger { background: #fee2e2; color: #b91c1c; }
+.btn-danger:hover { background: #fecaca; }
+
+.btn-ok { background: #d1fae5; color: #047857; }
+.btn-ok:hover { background: #a7f3d0; }
+
+/* Tombol "+ Tambah Admin" (elemen button memakai gaya .btn-primary) */
+.btn-primary.btn-tambah {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.form-inline { display: inline; }
+
+.badge-role { background: #ede9fe; color: #7c3aed; }
+
+/* Input password di modal (Dashboard.css hanya mengatur text dan number) */
+.modal-card input[type="password"] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 13.5px;
+    outline: none;
+    background: #f9fafb;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.modal-card input[type="password"]:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+    background: #fff;
+}
+
+.modal-card button.btn-primary { padding: 10px 18px; }
+
+.modal-akun {
+    font-size: 13.5px;
+    margin-bottom: 14px;
+}
+
+.hint {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-top: 4px;
+}

@@ -1,0 +1,114 @@
+/* =========================================================
+   SIWARGA - DASHBOARD ADMIN
+   ========================================================= */
+
+/* =========================================================
+   PROGRESS AKTIVASI AKUN
+   ========================================================= */
+
+.account-progress {
+  background: #fff;
+  border: 1px solid #e8ebf0;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.progress-header h3 {
+  font-size: 15px;
+  margin: 0;
+}
+
+.progress-value {
+  color: #4f46e5;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.progress-bar {
+  height: 9px;
+  background: #eef0f4;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #4f46e5;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+/* =========================================================
+   KARTU KELUARGA
+   ========================================================= */
+
+.kk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.kk-item {
+  padding: 13px;
+  background: #f8fafc;
+  border-radius: 10px;
+}
+
+.kk-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 5px;
+}
+
+.kk-number {
+  font-size: 13px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.kk-count {
+  font-size: 11px;
+  color: #4f46e5;
+  font-weight: 600;
+}
+
+.kk-name {
+  font-size: 12px;
+  color: #475569;
+  margin-bottom: 3px;
+}
+
+.kk-address {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.empty {
+  padding: 35px 20px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .account-progress {
+    margin-bottom: 18px;
+  }
+}
